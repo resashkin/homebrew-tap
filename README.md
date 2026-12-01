@@ -3,7 +3,9 @@
 Homebrew tap.
 
 ```sh
-brew install --cask resashkin/tap/studio-display-helper
+brew tap resashkin/tap
+brew trust resashkin/tap   # newer Homebrew asks to trust third-party taps
+brew install --cask studio-display-helper
 ```
 
 | Cask | |
